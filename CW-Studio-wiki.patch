@@ -1,16 +1,16 @@
-From 1f191f03e8f216e0d3ae14ca95ca512b79ebf602 Mon Sep 17 00:00:00 2001
+From c1fbeee32bb3c6ec9e14bd4e9b4ef022e9dd4121 Mon Sep 17 00:00:00 2001
 From: pkh31337 <16266022+pkh31337@users.noreply.github.com>
-Date: Wed, 2 Dec 2026 00:10:48 +0900
+Date: Wed, 2 Dec 2026 00:18:52 +0900
 Subject: [PATCH] Document CW Studio and link it from Utilities
 
 
 diff --git a/CW-Studio.md b/CW-Studio.md
 new file mode 100644
-index 0000000..4c43c91
+index 0000000..4935645
 --- /dev/null
 +++ b/CW-Studio.md
 @@ -0,0 +1,116 @@
-+**CW Studio** teaches Morse code on the PortaPack. You can watch a letter flash, try tapping it yourself, and save a practice phrase as audio to hear later. All six tools work locally with the screen, controls and SD card. You can practise with the antenna disconnected.
++**CW Studio** lets you practise Morse code on the PortaPack with the antenna disconnected. Start in **Codebook** to see how the letter A flashes. Then open **Fist coach** and tap the same letter with the **SELECT** button. For listening practice, **WAV practice** saves a phrase to the SD card as an audio file.
 +
 +[![CW Studio opening menu with Codebook, Timing lab, Copy drill, Fist coach, QSO phrases and WAV practice][menu]][menu]
 +
@@ -33,18 +33,18 @@ index 0000000..4c43c91
 +| Switch tools | Tap the **tool name with the small down arrow**, just below the top bar. | Highlight the tool name and press **SELECT** to reopen the six-tool menu. |
 +| Exit to Utilities | Tap the **back arrow at the very top left**. | Press **Up** past the tool name into the Mayhem status bar, move **Left** to the back arrow and press **SELECT**. **Down** returns focus to the app. |
 +
-+## Your first letter — Codebook
++## Codebook
 +
 +In Morse, a short mark is a **dot** (or *dit*) and a long mark is a **dash** (or *dah*). A dash lasts three dots. The short dark gap between marks belongs to the same letter. A longer gap tells you a new letter is coming. **CW** is the radio term *continuous wave*, commonly used for Morse operation.
 +
 +1. Open **Codebook**. On first launch the letter is **A**. The printed pattern `.-` means one dot followed by one dash.
-+2. Tap **Flash** once and watch the wide horizontal bar below the pattern. After about half a second it lights briefly, goes dark, then lights for longer. That whole rhythm is **one A**. The marks drawn above the bar stay on screen as a reference.
++2. Tap **Flash** once and watch the wide bar below the pattern. After about half a second you’ll see a short flash, a pause and a long flash. Together they spell **A**. The printed pattern stays on screen so you can follow along.
 +3. Tap **Next** to select **B**, then **Flash**. This time look for **one long flash and three short ones** (`-...`). If the short flashes run together to your eye, use the slow setting below and try B again.
 +4. **Prev** goes back one entry. **Group** jumps to the start of the next set of characters. The book has 26 letters, 10 digits and seven punctuation marks (`. , ? / = + @`).
 +
 +[![Codebook showing B, one long mark and three short marks, with Flash below][book]][book]
 +
-+## Set a comfortable speed — Timing lab
++## Timing lab
 +
 +**WPM** means *words per minute*. **Character WPM** sets how quickly the marks in a letter flash. **Effective WPM** sets the overall pace of a phrase. Lowering just the effective speed gives you extra thinking time between letters and words. This is called **Farnsworth spacing**. The app shows durations in **ms**, or milliseconds (1,000 ms is one second).
 +
@@ -57,7 +57,7 @@ index 0000000..4c43c91
 +
 +[![Timing lab at 18 character WPM and 12 effective WPM, showing dot, dash, letter gap and word gap][timing]][timing]
 +
-+## Read a mystery word — Copy drill
++## Copy drill
 +
 +Here *copy* means recognising what someone sent. The app chooses from 16 short Morse words or abbreviations and offers three answers.
 +
@@ -67,7 +67,7 @@ index 0000000..4c43c91
 +
 +[![A completed Copy drill round with DE selected, one correct answer and one attempt][drill]][drill]
 +
-+## Tap your own letter — Fist coach
++## Fist coach
 +
 +In Morse, your *fist* is your personal keying rhythm. Fist coach shows how long you actually held the key and how that compares with the goal. For a first attempt, set **10 / 10** in Timing lab.
 +
@@ -80,7 +80,7 @@ index 0000000..4c43c91
 +
 +[![Fist coach showing a 367 ms hold, one dash, decoded T and the timing feedback Long][fist]][fist]
 +
-+## Read a radio exchange — QSO phrases
++## QSO phrases
 +
 +A **QSO** is a radio contact. Open **QSO phrases**, use **Prev** or **Next** to choose one of eight short examples, and read the plain-language meaning underneath. Tap **Flash** and watch for the longer pauses between words. For a first exercise, choose **UR RST 579**. Try to spot three groups on the first play, then pick out the final digits on the second play.
 +
@@ -97,7 +97,7 @@ index 0000000..4c43c91
 +
 +[![UR RST 579 and its meaning on the QSO phrases screen][qso]][qso]
 +
-+## Hear the same phrase — WAV practice
++## WAV practice
 +
 +1. With a phrase selected, tap the tool name and open **WAV practice**. Your phrase carries over from QSO phrases. **Prev** and **Next** let you change it here as well.
 +2. Tap **Write WAV** once and keep the tool open while **Writing** is displayed. At **Saved**, note the exact filename. `/CW00.WAV` means the file is at the top level of the SD card, beside the `APPS` folder. The number depends on which names are already in use.
@@ -127,12 +127,12 @@ index 0000000..4c43c91
 +[saved]: https://raw.githubusercontent.com/pkh31337/portapack-mayhem/7707abf8978a694c57ca67005a849fa9f9a34d0d/09-wav-saved.png
 +[play]: https://raw.githubusercontent.com/pkh31337/portapack-mayhem/7707abf8978a694c57ca67005a849fa9f9a34d0d/10-wav-playback.png
 diff --git a/Utilities.md b/Utilities.md
-index cba9781..4e7acf3 100644
+index cba9781..5f84ea9 100644
 --- a/Utilities.md
 +++ b/Utilities.md
 @@ -5,2 +5,3 @@ The Utilities category contains tools and helper applications. Apps marked with
  * [Cart Lock](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Cart-Lock) ⬡ — Shopping cart lock transmitter.
-+* [CW Studio](https://github.com/portapack-mayhem/mayhem-firmware/wiki/CW-Studio) — Learn Morse code, practise keying and save practice audio with the standalone SD app (`cw_studio.ppmp`).
++* [CW Studio](https://github.com/portapack-mayhem/mayhem-firmware/wiki/CW-Studio) lets you practise Morse code on screen and save phrases as WAV files. The app runs from `APPS/cw_studio.ppmp` on the SD card.
  * [Debug](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Debug) — Hardware and software diagnostic tools.
 diff --git a/_Sidebar.md b/_Sidebar.md
 index 0903b46..7c12015 100644
